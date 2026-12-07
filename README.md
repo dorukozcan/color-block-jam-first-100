@@ -18,6 +18,8 @@ This is an independent player study of one new account's first 100 levels (iPhon
 
 This is one player's log. It shows what happened to me, not what happens on average.
 
+**Same method on a third game:** [Pixel Flow](https://github.com/dorukozcan/pixel-flow-first-100) (out of space), one new account's first 100 levels.
+
 ## The test I would run (not run)
 
 The question: does a stronger second offer at the same price help players finish the attempt, and does it teach them to close the first offer at later time-outs?
